@@ -6,17 +6,17 @@ workflows:
     '.github/workflows/check-new-cops.yml':
         - 'actions/checkout@v7.0.1'
         - 'mshick/add-pr-comment@v3.12.0'
-        - 'ruby/setup-ruby@v1.345.0'
+        - 'ruby/setup-ruby@v1.348.0'
     '.github/workflows/dependabot-changeset.yml':
         - 'actions/checkout@v7.0.1'
         - 'dependabot/fetch-metadata@v3.1.0'
     '.github/workflows/main.yml':
         - 'actions/checkout@v7.0.1'
-        - 'ruby/setup-ruby@v1.345.0'
+        - 'ruby/setup-ruby@v1.348.0'
     '.github/workflows/prepare-release.yml':
         - 'actions/checkout@v7.0.1'
         - 'knope-dev/action@v2.1.2'
-        - 'ruby/setup-ruby@v1.345.0'
+        - 'ruby/setup-ruby@v1.348.0'
     '.github/workflows/release.yml':
         - 'actions/checkout@v7.0.1'
         - 'knope-dev/action@v2.1.2'
@@ -41,8 +41,8 @@ dependencies:
         commit: 'sha1-ec328af66588ab8f77cdeb2c264f14aba45bbf59'
         owner_id: 277401
         repo_id: 223494945
-    'ruby/setup-ruby@v1.345.0':
-        ref: 'v1.345.0'
-        commit: 'sha1-145243922b4465b78e04dd66294782c7de45901f'
+    'ruby/setup-ruby@v1.348.0':
+        ref: 'v1.348.0'
+        commit: 'sha1-7eaac3fe3108dfb746bef3a3c1a21344d57923c7'
         owner_id: 210414
         repo_id: 231208785
